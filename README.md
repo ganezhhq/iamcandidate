@@ -1,10 +1,24 @@
-# IamCandidate
+<p align="center">
+  <img src="docs/readme/mark.png" alt="" width="84">
+</p>
 
-**A personal command center for the job search.** IamCandidate brings applications, referrals, interviews, resumes, documents and professional knowledge into one private workspace, and connects it to the browser where the applying happens.
+<h1 align="center">IamCandidate</h1>
 
-[Live app](https://knot-ui-eight.vercel.app) · [Frontend](https://github.com/GanezhHQ/iamcandidate-ui) · [Backend](https://github.com/GanezhHQ/iamcandidate-server) · [Browser extension](https://github.com/GanezhHQ/iamcandidate-extension)
+<p align="center">A personal command center for the job search.</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/workspace-career-19a799" alt="workspace career">
+  <img src="https://img.shields.io/badge/client-web_app-4e74d6" alt="client web app">
+  <img src="https://img.shields.io/badge/browser-Chrome-7857df" alt="browser Chrome">
+</p>
+
+<p align="center"><strong><a href="https://knot-ui-eight.vercel.app/">Open IamCandidate</a> &nbsp;·&nbsp; <a href="#repositories">Repositories</a></strong></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ganezhhq/iamcandidate-ui/main/iamcandidate-cover.png" alt="IamCandidate workspace and dashboard" width="840">
+</p>
+
+IamCandidate brings applications, referrals, interviews, resumes, documents and professional knowledge into one private workspace, and connects it to the browser where the applying happens.
 
 ## Overview
 
